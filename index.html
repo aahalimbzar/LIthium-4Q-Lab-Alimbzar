@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+        <meta character="UTF-8">
+        <meta name="author" content="My name">
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <form name="grocery" action="checkout.html" onsubmit="return validateForm();">
+                <label for="name">Your name:</label>
+                <input type="text" name="name" id="name" required></input:>
+            
+            <br><br>
+
+            <label for="biscuit">How many biscuits would you like to purhase?:</label>
+            <input type="number" name="biscuit" id="biscuit" required min="0" max="100" >
+
+            <br><br>
+
+            <label for="milk">How much milk would you like to purchase?:</label>
+            <input type="number" name="milk" id="milk" required min="0" max="100" >
+
+             <br><br>
+
+            <label for="payment">How much money do you currently have with you?:</label>
+            <input type="payment" name="payment" id="payment" required min="0" step="0.1">
+            
+             <br><br>
+            
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+            <script src="index.js"></script>
+            </form>
+        </body>
+</html>
